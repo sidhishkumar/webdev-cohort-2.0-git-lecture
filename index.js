@@ -15,3 +15,7 @@ function subtract(a, b){
 }
 
 subtract(10, 4)
+subtract(10, 4)
+subtract(10, 4)
+subtract(10, 4)
+
