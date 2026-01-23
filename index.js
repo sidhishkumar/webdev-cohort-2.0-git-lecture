@@ -37,4 +37,7 @@ subtract(10, 4)
 subtract(10, 4)
 subtract(10, 4)
 
+<<<<<<< HEAD
 >>>>>>> feat/a
+=======
+>>>>>>> 01618c7 (add subtract again)
