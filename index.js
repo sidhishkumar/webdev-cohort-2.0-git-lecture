@@ -24,7 +24,6 @@ add(10,10)
 
 
 // test branch 5
-=======
 
 // https://github.com/piyushgarg-dev/dsa
 
@@ -37,7 +36,5 @@ subtract(10, 4)
 subtract(10, 4)
 subtract(10, 4)
 
-<<<<<<< HEAD
->>>>>>> feat/a
-=======
->>>>>>> 01618c7 (add subtract again)
+
+
