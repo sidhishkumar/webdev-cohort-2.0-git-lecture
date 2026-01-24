@@ -1,0 +1,23 @@
+[33mcommit f0230548b3ead6b2791b8f2437001f8336ff7265[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m)[m
+Author: sidhishkumar <sidhishkumar@gmail.com>
+Date:   Thu Jan 22 21:47:25 2026 +0530
+
+    add one more function call for 4, 8
+
+[33mcommit 42d8fce390a36a21a47c953303d30e8cd2d48761[m
+Author: sidhishkumar <sidhishkumar@gmail.com>
+Date:   Thu Jan 22 21:44:13 2026 +0530
+
+    add one more function call
+
+[33mcommit 51e6761e71ccef2c0e4b161e8deb35a3f66104b7[m
+Author: sidhishkumar <sidhishkumar@gmail.com>
+Date:   Thu Jan 22 21:38:36 2026 +0530
+
+    add one more add function call
+
+[33mcommit 7e978a21b92440e01c7b970dab5b816934692bdd[m
+Author: sidhishkumar <sidhishkumar@gmail.com>
+Date:   Thu Jan 22 21:30:10 2026 +0530
+
+    add index.js file
